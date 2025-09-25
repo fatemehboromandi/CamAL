@@ -15,3 +15,7 @@ training/
 tmp/
 *.ipynb
 *.csv
+
+# Keep curated notebooks under version control
+!notebooks/
+!notebooks/*.ipynb
