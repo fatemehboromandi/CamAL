@@ -13,5 +13,9 @@ wheels/
 HPCResults/
 training/
 tmp/
-*.ipynb
 *.csv
+
+# Ignore notebook files by default but keep curated notebooks here
+*.ipynb
+!notebooks/
+!notebooks/*.ipynb
